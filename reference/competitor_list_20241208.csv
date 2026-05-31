@@ -1,0 +1,304 @@
+﻿id,chn_name,full_name,first_name,last_name,sex,club,birth,event,weapon,group
+3378,範悠然,FAN You Ran,You Ran,FAN,M,i-fencing,14/4/2020,U5MF,F,under-5
+3379,温祉諾,Wan Chi Lok George ,Chi Lok George ,Wan,M,劍樂會,10/4/2020,U5MF,F,under-5
+3380,葉楚楓,Ip Cho Fung,Cho Fung,Ip,M,Asian Fencing School,4/5/2019,U5MF,F,under-5
+3381,黃皓洋,Wong Ho Yeung,Ho Yeung ,Wong,M,Fencers Club (Hong Kong) Kowloon,2/10/2019,U5MF,F,under-5
+3382,陳竤準,Chan Andrew Ethan,Andrew Ethan,Chan,M,Novus Fencing,8/1/2020,U5MF,F,under-5
+3383,鄭丞博,Cheng Shing Pok,Shing pok,Cheng,M,I-Fencing Alliance club,16/5/2019,U5MF,F,under-5
+3384,黃柏晞,Wong Pak Hei,Pak Hei,Wong,M,Buddhist Chi Kwong Kindergarten,6/8/2019,U5MF,F,under-5
+3385,林睿弘,Lim Yui wang,Yui wang ,Lim ,M,Primo fencing ,24/6/2019,U5MF,F,under-5
+3386,鄭澤鈿,CHENG TZAR TIN,TZAR TIN,CHENG,M,劍樂會,9/1/2020,U5MF,F,under-5
+3387,鄧睿言,Tang Yui Yin Duncan,Yui Yin Duncan ,Tang ,M,i-Fencing,13/3/2019,U5MF,F,under-5
+3388,關丞祐,Kwan Shing Yau,Shing Yau,Kwan,M,FSA,15/3/2019,U5MF,F,under-5
+3389,陳澤鋒,Chan Adrian,Adrian,Chan,M,劍樂會,21/3/2019,U5MF,F,under-5
+3390,葉柏言,Yip Pan Yin,Pan Yin,Yip,M,i-Fencing,1/1/2019,U5MF,F,under-5
+3391,梁靖苗,Leung Ching Miu,Ching miu,Leung,F,劍樂會,9/5/2019,U5MF,F,under-5
+3392,黃祉淘,Wong Tsz To,Tsz To,Wong,F,Unique Fencing,6/7/2020,U5MF,F,under-5
+3393,蒋寅荣,Cheung Edwin,Edwin ,Cheung ,M,剑乐会,30/12/2018,U6F,F,under-6
+3394,黎信朗,Lai Shun Long,SHUN LONG,LAI,M,劍樂會,5/6/2018,U6F,F,under-6
+3395,張靖朗,Cheung Ching Long,Ching Long,Cheung,M,I-fencing,18/3/2018,U6F,F,under-6
+3396,黃天澤,Wong tin chak ,tin chak,wong,M,Co fencing space,18/12/2018,U6F,F,under-6
+3397,邱雋焱,Yau Chun Yim,CHUN YIM,Yau,M,I-fencing,28/3/2018,U6F,F,under-6
+3398,呂信賢,LUI Shun Yin Hanson,Shun Yin Hanson,Lui,M,i-Fencing,12/5/2018,U6F,F,under-6
+3399,梁廷謙,Leung ting him,Ting him,Leung ,M,菁薈劍擊中心,22/1/2018,U6F,F,under-6
+3400,鄭佑陽,Cheng YAU YEUNG,YAU YEUNG,Cheng ,M,AFC(HK),28/11/2018,U6F,F,under-6
+3401,李暐晨,"Li Wai Sun, Max","Wai Sun, Max",Li,M,Rainbow Fencing 中華傳導會呂明才小學,8/1/2018,U6F,F,under-6
+3402,王朗軒,Co Jeremy,Jeremy,Co,M,I fencing,6/3/2018,U6F,F,under-6
+3403,倫栢熹,Lun Pak Hei Triston,Pak Hei Triston ,Lun,M,Blazing star fencing,1/1/2018,U6F,F,under-6
+3404,鄧子龍,Tang Tsz Lung,Tsz Lung,Tang,M,Blazing Star Fencing,4/5/2018,U6F,F,under-6
+3405,杜浩沄,Du Hao Yun Louis,Hao Yun Louis,Du,M,I-Fencing ,18/5/2018,U6F,F,under-6
+3406,何景滔,Ho King To,King To,Ho,M,劍擊學堂,25/7/2018,U6F,F,under-6
+3407,林謙,Lam Matt Him,Matt Him,Lam,M,Asian Fencing College (Hong Kong),29/8/2018,U6F,F,under-6
+3408,陳沂禛,Chan Dezon,Dezon ,Chan,M,IFencing ,29/9/2017,U7F,F,under-7
+3409,張修瑜,Tavian Cheung,Cheung,Tavian,M,劍樂會,28/1/2017,U7F,F,under-7
+3410,黃肇禧,Wong Siu Hei,Siu Hei,Wong ,M,i-Fencing Alliance Club,23/4/2017,U7F,F,under-7
+3411,謝卓言,Tse Cheuk Yin,Cheuk Yin,Tse ,M,I-fencing,31/1/2017,U7F,F,under-7
+3412,李俊頤,Lee Chun Yi,Chun Yi,LEE,M,劍樂會,16/12/2017,U7F,F,under-7
+3413,葉珀麟,Ip Pak Lun,Pak Lun,Ip,M,Ifencing,4/1/2017,U7F,F,under-7
+3414,何約希,Ho Yeuk Hei Joshua,Yeuk Hei Joshua ,Ho,M,劍樂會,10/4/2017,U7F,F,under-7
+3415,姚世譽,Iu Sai Yu,SAI YU,IU,M,菁薈,10/5/2017,U7F,F,under-7
+3416,黃子雍,Wong Tsz Yung,Tsz Yung,Wong,M,Unique Fencing,29/11/2017,U7F,F,under-7
+3417,楊頌一,Yeung Jung Yat,Jung Yat,Yeung,M,Fencing Laboratory,4/4/2017,U7F,F,under-7
+3418,馮正安,Fung Nico,Nico,Fung,M,iFencing,20/3/2017,U7F,F,under-7
+3419,陳儒驍,Chan Yu Hiu Recio,Yu Hiu Recio,Chan,M,劍樂會,25/2/2017,U7F,F,under-7
+3420,黃敏軒,Wong Lucas Man Hin,Lucas Man Hin,Wong ,M,Ignite Fencing Club,20/9/2017,U7F,F,under-7
+3421,周祉均,Chow Tsz Kwan Lucas,Tsz Kwan Lucas ,Chow ,M,Fencing podium ,13/4/2017,U7F,F,under-7
+3422,倫栢熹,Lun Pak Hei Triston,Pak Hei Triston ,Lun,M,Blazing star fencing,1/1/2018,U7F,F,under-7
+3423,葉柏謙,Yip Pak Him Oscar,Pak Him Oscar,Yip,M,Byjoss,16/3/2017,U7F,F,under-7
+3424,曾珀言,Tsang Pak Yin Chase,Pak Yin Chase,Tsang,M,Ifencing,27/2/2017,U7F,F,under-7
+3425,許泰然,Hui Tai Yin,Tai Yin,Hui,M,培基小學,8/5/2017,U7F,F,under-7
+3426,黃奕朗,Wong Chester,Chester ,Wong,M,Elite Academy of Fencing,31/12/2017,U7F,F,under-7
+3427,陳傲正,Chan Ngo Ching,Ngo Ching,Chan,M,FCHK,20/10/2017,U7F,F,under-7
+3428,孫浩皓,Suen Ho Ho,HO HO,SUEN,M,Joytiquette Fencing Academy ,28/12/2017,U7F,F,under-7
+3429,芮溥恩,Yui Po Yun Lincoln,Po Yun Lincoln ,Yui,M,La Salle Primary School,5/8/2017,U7F,F,under-7
+3430,王格雅,Wang Alice,Alice,Wang,F,Basis International Guangzhou,27/6/2017,U7WF,F,under-7
+3431,李心悅,Lee Sum Yuet ,Sum Yuet,Lee,F,I-Fencing,24/1/2017,U7WF,F,under-7
+3432,黃千夏,Wong Chin Ha,Chin Ha,Wong,F,雨天晴,20/6/2017,U7WF,F,under-7
+3433,王𤋮晴,Wong Hei Ching Jasmine,Hei Ching Jasmine,Wong,F,FCHK,21/7/2017,U7WF,F,under-7
+3434,李梓瑜,Lee Tzu Yu,Tzu Yu,Lee,F,Fencing Podium ,19/9/2017,U7WF,F,under-7
+3435,高羨善,Ko Sin Sin,Sin Sin,Ko,F,LWFS,16/1/2017,U7WF,F,under-7
+3436,蔣璟琳,Cheung King Lam Amelia,King Lam Amelia,Cheung,F,Fencers Club Hong Kong,26/4/2017,U7WF,F,under-7
+3437,殷曉楠,Yan Hiu Nam,Hiu Nam,Yan,F,Hong Kong Fencing School ,27/1/2017,U7WF,F,under-7
+3438,黃芊瑜,Wong Chin Yu,Chin Yu,Wong,F,I-Fencing,11/1/2018,U7WF,F,under-7
+3439,白浩辰,Bai Haochen,Haochen,Bai,F,中山市,1/1/2017,U7WF,F,under-7
+3440,許靖恒,Xu Jingheng,Jingheng,Xu,M,Ifencing,20/2/2016,U8F,F,under-8
+3441,李晤,Li Oliver,Oliver,Li,M,-,10/12/2016,U8F,F,under-8
+3442,蔡中堯,Choi Christian W,Christian W,Choi ,M,I Fencing ,18/1/2016,U8F,F,under-8
+3443,陳佑安,Chan Taylor,Taylor,Chan,M,Fencing Laboratory,17/6/2016,U8F,F,under-8
+3444,鮑信掀,Pau Shun Hin,Shun Hin,Pau,M,劍樂會 / 喇沙小學,22/10/2016,U8F,F,under-8
+3445,施俊曦,Sze Jun Hei,Jun Hei,SZE,M,ifencing ,4/5/2016,U8F,F,under-8
+3446,馮宥舜,Fung Yau Shun,Yau Shun,Fung,M,i Fencing,13/6/2016,U8F,F,under-8
+3447,鄧柏傲,Tang Theo,Theo,Tang,M,Fencing Podium,1/3/2016,U8F,F,under-8
+3448,胡啟雋,Wu Kai Chun,KAI CHUN,WU,M,FCHK,25/7/2016,U8F,F,under-8
+3449,鄭博日,Cheng Pok Yat,POK YAT,CHENG,M,Fencing Laboratory,2/4/2016,U8F,F,under-8
+3450,王柏彥,Wong Pak Yin Nathan,PAK YIN NATHAN,WONG,M,Rainbow Fencing,17/9/2016,U8F,F,under-8
+3451,徐懿,Tsui Ashley,Ashley,Tsui,M,劍樂會,25/12/2016,U8F,F,under-8
+3452,馬一晉,Ma Yat Chun,Yat Chun,MA ,M,I-Fencing ,29/1/2016,U8F,F,under-8
+3453,鍾珀施,Chung Pak Sze Persy,Pak Sze Persy,Chung,F,i-Fencing,16/3/2016,U8WF,F,under-8
+3454,杜芯兒,To Sum Yee,Sum Yee,To,F,iFencing,22/3/2016,U8WF,F,under-8
+3455,蔡曦文,Choi Hay Man Anthea,Hay Man Anthea,Choi,F,i-Fencing,12/2/2016,U8WF,F,under-8
+3456,周恩彤,Zhou Yan Tung,Yan Tung,ZHOU,F,FCHK,18/5/2016,U8WF,F,under-8
+3457,方奕甯,Fong Yik Ning Audrey,Yik Ning Audrey,Fong,F,Rainbow fencing,25/11/2016,U8WF,F,under-8
+3458,鄧卓瑜,Tang Cheuk Yu,Cheuk Yu,Tang,F,Rainbow Fencing ,13/5/2016,U8WF,F,under-8
+3459,陳嘉希,Chan Ka Hei Audrey,Ka Hei Audrey,Chan,F,劍樂會,15/12/2016,U8WF,F,under-8
+3460,譚子妤,Tam Tsz Yu,Tsz Yu,Tam,F,HKFS,8/11/2016,U8WF,F,under-8
+3461,莫依桐,Mok Yee Tung,Yee Tung,Mok,F,i fencing,2/8/2016,U8WF,F,under-8
+3462,譚焯翹,Tam Cheuk Kiu,Cheuk Kiu,Tam,F,Fencing Podium,8/3/2016,U8WF,F,under-8
+3463,吳梓渝,Ng Tsz Yu Aviana,Tsz Yu (Aviana),Ng,F,Abbotsleigh Junior School,5/8/2016,U8WF,F,under-8
+3464,梁翊菲,Leung Yik Fei Felicia,Yik Fei Felicia,Leung,F,Rainbow Fencing,12/9/2016,U8WF,F,under-8
+3465,王俙晴,Wong Hei Ching Michelle,Hei Ching Michelle,WONG,F,ALL FENCERS CLUB,15/11/2016,U8WF,F,under-8
+3466,黃肇衡,Wong Siu Hang,Siu Hang,Wong,M,i-Fencing Alliance Club,9/7/2015,U9MF,F,under-9
+3467,文濼維,Man Lok Wai Norris, Lok Wai Norris ,Man,M,i-Fencing,29/4/2015,U9MF,F,under-9
+3468,何旨臻,Ho Tsz Chun Jeremy,Tsz chun Jeremy,Ho,M,i-Fencing ,28/12/2015,U9MF,F,under-9
+3469,陳縉熹,Chan Chun Hei,Chun Hei,Chan,M,I-fencing,2/2/2015,U9MF,F,under-9
+3470,倫朗竣,Lung Long Chun,Long Chun,Lung,M,火炭,18/5/2015,U9MF,F,under-9
+3471,劉浩霆,Lau Ho Ting Charmen,Ho Ting Charmen,Lau ,M,Ifencing,2/4/2015,U9MF,F,under-9
+3472,任卓飛,Yam Cheuk Fei,Cheuk Fei,Yam ,M,LEHK,7/3/2015,U9MF,F,under-9
+3473,鄭佑晞,Cheng Yau Hei ,Yau Hei ,CHENG,M,AFC(HK),18/11/2015,U9MF,F,under-9
+3474,吳穎卓,Ng Wing Cheuk ,Wing Cheuk,Ng,M,LEHK,10/11/2015,U9MF,F,under-9
+3475,陳樂天,Chan Lok Tin ,Lok tin,Chan,M,FCHK,11/3/2015,U9MF,F,under-9
+3476,陳湐澄,Chan Pak Ching,Pak Ching,Chan ,M,I fencing,4/15/2015,U9MF,F,under-9
+3477,盧明德,Lo Ming Tak Wilson,MING TAK WILSON,LO,M,EXCEL FENCING,29/11/2015,U9MF,F,under-9
+3478,阮德劻,Yuen Clayton,clayton ,yuen,M,iFencing,27/4/2015,U9MF,F,under-9
+3479,方奕甯,Fong Yik Ning Audrey,Yik Ning Audrey,Fong,F,Rainbow fencing,30/11/2016,U9MF,F,under-9
+3480,何律賢,Ho Lut Yin,Ho,Lut Yin,F,順德聯誼總會胡少渠紀念小學,2/5/2015,U9MF,F,under-9
+3481,林安遙,Lam On Yiu,On Yiu,Lam,F,Rainbow Fencing ,20/7/2015,U9MF,F,under-9
+3482,蘇家妍,So Alysha Ga Yin,Alysha Ga Yin,So,F,Hong Kong Fencing Master,10/7/2015,U9MF,F,under-9
+3483,陳以晴,Chan Yi Ching Natasha,Yi Ching Natasha,Chan,F,劍樂會,16/11/2015,U9MF,F,under-9
+3484,邱熙媛,Sheron Yau,Sheron,Yau,F,I fencing,11/3/2015,U9MF,F,under-9
+3485,鄭一心,Cheng Yat Sum,Yat Sum,Cheng,F,Rainbow Fencing,18/11/2015,U9MF,F,under-9
+3486,黄思永,"Huang, Siyong Anthony ",Siyong Anthony ,Huang,M,I-Fencing,29/11/2014,U10F,F,under-10
+3487,江柏熹,KONG PAK HEI JAYDEN,Pak Hei Jayden ,Kong ,M,I -Fencing Allance Club ,28/3/2014,U10F,F,under-10
+3488,何星佑,Ho Remus,Remus,Ho,M,I fencing ,17/5/2014,U10F,F,under-10
+3489,俞政佑,Yee Ching Yau Ethan ,Ching Yau Ethan,Yee,M,I-Fencing,20/1/2014,U10F,F,under-10
+3490,戴宇軒,Tai Yu Hin,Yu Hin,Tai,M,劍樂會,19/1/2014,U10F,F,under-10
+3491,林浩然,Lam Ho Yin Adrian ,Ho Yin Adrian ,Lam,M,I-fencing,9/8/2014,U10F,F,under-10
+3492,何沇澄,Ho Yin Ching Jase,Yin Ching Jase,Ho,M,雨天晴,13/7/2014,U10F,F,under-10
+3493,馬浚皓,Ma Chun Ho,Chun ho,MA,M,AF,19/4/2014,U10F,F,under-10
+3494,陳倬爾,Chan Cheuk Yi Andes,Cheuk Yi Andes,Chan,M,Life-wide Fencing Studio,11/2/2014,U10F,F,under-10
+3495,文焯昕,Man Cheuk Yan,Cheuk Yan,Man,M,禮悅劍擊學院,18/11/2014,U10F,F,under-10
+3496,姚人凱,Yeo Declan,Declan ,Yeo,M,劍樂會,5/9/2014,U10F,F,under-10
+3497,馬一晉,Ma Yat Chun,Yat Chun,Ma,M,I-Fencing,29/1/2016,U10F,F,under-10
+3498,周愷凝,Chou Hoi Ying Ashley,Hoi Ying Ashley,Chou,F,iFencing ,14/5/2014,U10WF,F,under-10
+3499,林衍晴,Lam Hin Ching Jasmine,Hin Ching Jasmine,Lam ,F,I-Fencing Alliance Club ,26/2/2014,U10WF,F,under-10
+3500,蔡晧琳,Tsoi Ho Lam,Ho Lam,Tsoi,F,馬鞍山聖公會主風小學,15/12/2014,U10WF,F,under-10
+3501,徐菀婧,Chui YUEN CHING CHARMAINE,YUEN CHING CHARMAINE,CHUI,F,Chan Sui Ki (La Salle) Primary School,24/5/2014,U10WF,F,under-10
+3502,吳昕然,Ng Yan Yin (Alicia),Yan Yin (Alicia),Ng,F,Abbotsleigh Junior School,1/6/2014,U10WF,F,under-10
+3503,王俙嵐,WONG HEI NAM JANELLE,HEI NAM JANELLE,WONG,F,ALL FENCERS CLUB,18/9/2014,U10WF,F,under-10
+3504,周梓晴,Chow Tsz Ching,Tsz Ching,Chow,F,劍樂會,15/9/2014,U10WF,F,under-10
+3505,傅若原,Fu ruoyuan,ruoyuan,Fu,F,中山市,7/7/2014,U10WF,F,under-10
+3506,孔庆笙,Hung Hing Sang,Hing Sang,Hung,M,劍樂會,2/10/2013,U11MF,F,under-11
+3507,梁衍齊,Leung Hin Chai ,Hin Chai,Leung ,M,I fencing,30/6/2013,U11MF,F,under-11
+3508,吳榗健,Tanaka Alexander,Alexander,Tanaka,M,iFencing,9/8/2013,U11MF,F,under-11
+3509,陳正朗,CHAN CHING LONG,CHING LONG,CHAN,M,劍樂會,10/1/2013,U11MF,F,under-11
+3510,陳澤瑀,CHAN CHAK YU JAYDEN,CHAK YU JAYDEN,CHAN,M,I fencing,12/2/2012,U11MF,F,under-11
+3511,余睿哲,YU YU CHIT JESPER,YU CHIT JESPER,YU,M,Life-wide Fencing Studio,24/5/2013,U11MF,F,under-11
+3512,林逸朗,Lam Yat Long,Yat Long,Lam,M,AFC,22/2/2013,U11MF,F,under-11
+3513,羅皓捷,Law Ho Chit,Ho Chit,Law,M,劍樂會,2/3/2013,U11MF,F,under-11
+3514,王家逸,WONG ELVIS,ELVIS,WONG,M,LEHK,10/6/2013,U11MF,F,under-11
+3515,李朗瑜,Lee Long Yu,Long Yu,Lee,M,劍樂會,30/11/2013,U11MF,F,under-11
+3516,甄柏熙,Yan Pak Hei,Pak Hei,Yan,M,Pro Fencing ,15/8/2013,U11MF,F,under-11
+3517,姚人傑,Yeo Aidan,Aidan,Yeo,M,劍樂會,7/1/2013,U11MF,F,under-11
+3518,邱絺羅,Lee Yat Tsun,Heron,Yau,M,I fencing,19/12/2013,U11MF,F,under-11
+3519,柳淏文,LIU Aaron Haowen,Aaron Haowen,LIU,M,I fencing,22/6/2013,U11MF,F,under-11
+3520,李悅希,Li YUET HEI,YUET HEI,Li,F,Rainbow Fencing,12/4/2013,U11MF,F,under-11
+3521,蘇映潼,So Ying Tung,Ying Tung,So,F,i-Fencing,3/12/2013,U11MF,F,under-11
+3522,林安慈,Lam On Chi,On Chi,Lam,F,Ifencing,17/4/2013,U11MF,F,under-11
+3523,陳紫盈,Chan Tsz Ying Katrina,Tsz Ying Katrina,Chan,F,All Fencers Club ,4/1/2013,U11MF,F,under-11
+3524,林皓宜,Lam Ho Yi,Ho Yi,Lam,F,Apex,19/8/2013,U11MF,F,under-11
+3525,雷承天,Lui Shing Tin Lucas,Shing Tin Lucas,Lui,M,Rainbow Fencing,18/10/2012,U12MF,F,under-12
+3526,林逸朗,Lam Yat Long,Yat Long,Lam,M,Asian Fencing College (Hong Kong),22/2/2013,U12MF,F,under-12
+3527,楊靖珩,Young Ching Hang,Ching Hang,Young ,M,Apex Team Fencing ,4/12/2012,U12MF,F,under-12
+3528,張卓翹,Cheung Cheuk Kiu ,Cheuk Kiu ,Cheung ,M, I fencing,21/2/2012,U12MF,F,under-12
+3529,黃日朗,Wong Yat Long,Yat Long,Wong,M,Rainbow Fencing ,23/2/2012,U12MF,F,under-12
+3530,-,William Susanto ,William,Susanto,M,All Fencers Club,26/4/2012,U12MF,F,under-12
+3531,夏晉,HA Chun Varick ,Chun Varick,HA,M, I fencing,22/3/2012,U12MF,F,under-12
+3532,吳敏嘉,Ng Man Ka,Man Ka,Ng,F,Rainbow Fencing,4/4/2012,U12MF,F,under-12
+3533,彭綽琳,Pang Cheuk Lam,Cheuk Lam,Pang,F,劍樂會,15/3/2012,U12MF,F,under-12
+3534,李悅希,Li Yuet Hei ,Yuet Hei ,Li,F,Rainbow Fencing ,12/4/2013,U12MF,F,under-12
+3535,張芷晴,Cheung Tsz Ching Summer,Tsz Ching Summer ,Cheung ,F,Rainbow fencing ,5/8/2012,U12MF,F,under-12
+3536, 陈诗慧,chen shihui,shihui,chen,F,中山市,2/5/2012,U12MF,F,under-12
+3537,翁衍翹,Yung Hin Kiu,Hin Kiu, Yung,M,I-fencing,18/2/2011,U14MF,F,under-14
+3538,關佳煌,GUAN GREGORIOUS,GREGORIOUS ,GUAN,M,IFencing ,24/7/2010,U14MF,F,under-14
+3539,尹呈恩,WAN Ching Yan,Ching Yan,WAN,M,i-Fencing Alliance Club ,20/5/2011,U14MF,F,under-14
+3540,雷承天,Lui Shing Tin Lucas ,Shing Tin Lucas,Lui,M,Rainbow Fencing,18/10/2012,U14MF,F,under-14
+3541,黃健豪,Wong Kin Ho,Kin Ho,Wong ,M,i-Fencing Alliance Club Ltd.,28/9/2011,U14MF,F,under-14
+3542,方平,Fong Ping Heyden ,Ping Heyden ,Fong,M,Rainbow fencing ,31/10/2012,U14MF,F,under-14
+3543,吳智灝,Ng Chi Ho Louis,Chi Ho Louis,Ng,M,Rainbow Fencing. ,4/1/2012,U14MF,F,under-14
+3544,馬一正,MA Yat Ching,Yat Ching,MA,M,I-Fencing,2/5/2012,U14MF,F,under-14
+3545,-,William Susanto,William ,Susanto,M,All Fencers Club,26/4/2012,U14MF,F,under-14
+3546,夏晉,HA Chun Varick ,Chun Varick,HA,M, I fencing,22/3/2012,U14MF,F,under-14
+3547,黃荻翹,Wong TEK KIO,TEK KIO,WONG,F,澳劍劍擊,6/4/2011,U14MF,F,under-14
+3548,吳敏嘉,Ng Man Ka,Man Ka,Ng ,F,Rainbow Fencing,4/4/2012,U14MF,F,under-14
+3549,張芷晴,Cheung Tsz Ching Summer,Tsz Ching Summer ,Cheung ,F,Rainbow fencing ,5/8/2012,U14MF,F,under-14
+3550,郑峻希,Zheng Jun Xi,JUN XI,ZHENG,M,中山市,14/10/2016,U8MS,S,under-8
+3551,麥兆豐,Mak Siu Fung,Siu Fung,Mak,M,劍樂會聯盟俱樂部,4/4/2017,U8MS,S,under-8
+3552,梁逸軒,Leung Adrian Yat Hin,ADRIAN YAT-HIN,LEUNG,M,i-Fencing,31/3/2016,U8MS,S,under-8
+3553,蔡中舜,Choi Kameron W,Kameron W,Choi ,M,I Fencing ,18/1/2016,U8MS,S,under-8
+3554,何禹辰,Ho Yu Sen,YU SEN,HO,M,Primo Fencing,26/8/2016,U8MS,S,under-8
+3555,李俊熹,Lee Chun Hei,Chun Hei,LEE,M,聖公會奉基千禧小學,23/12/2016,U8MS,S,under-8
+3556,尹鈞御,Wan Kwan Ue,Kwan ue,Wan ,M,Primo ,17/12/2016,U8MS,S,under-8
+3557,梁善謙,Leung Sin Him Kanson,"Sin Him, Kanson",Leung ,M,Primo,6/9/2016,U8MS,S,under-8
+3558,李楚堯,Lee Cho Yiu,Cho Yiu,Lee,M,Primo Fencing,1/3/2016,U8MS,S,under-8
+3559,李屹涵,Li Yihan,Yihan,Li,M,IFencing,6/5/2017,U8MS,S,under-8
+3560,陳學謙,Chan Hok Him,Hok Him,Chan,M,i fencing,1/12/2016,U8MS,S,under-8
+3561,莊宏博,Chong Wang Bok Jairus,Wang Bok Jairus ,Chong ,M,Fencers Club Hong Kong ,23/1/2017,U8MS,S,under-8
+3562,陳翰鋒,Chan Hon Fung Ethan,Hon Fung ethan,Chan,M,Nil,30/4/2016,U8MS,S,under-8
+3563,张歌雅,Zhang Geya,GEYA,ZHANG,F,I-fencing Alliance Club,16/2/2017,U8MS,S,under-8
+3564,李恒宇,Li Youna,Youna,Li ,F,Primo Fencing,26/2/2017,U8MS,S,under-8
+3565,李佩芸,Lee Pui Wan,PUI WAN,LEE,F,Primo,23/11/2016,U8MS,S,under-8
+3566,楊希為,Xiwei Yang,Yang,Xiwei,F,Ifencing,3/7/2018,U8MS,S,under-8
+3567,陳詠絮,Chan Sienna Wing Sui,Sienna Wing Sui,Chan,F,Life Wide Fencing Studio,17/1/2016,U8MS,S,under-8
+3568,梁逸軒,Leung Adrian Yat-Hin,ADRIAN YAT-HIN,LEUNG,M,i-Fencing,31/3/2016,U10MS,S,under-10
+3569,羅坤輿,Law Kwan Yu-Aidan,"Kwan Yu, Aidan",Law,M,劍樂會,27/8/2015,U10MS,S,under-10
+3570,梁舜堯,Leung Baron Shun-Yiu,Baron Shun Yiu,Leung,M,I Fencing,5/10/2014,U10MS,S,under-10
+3571,葉進謙,Yip Chun-Him,Chun him,Yip ,M,Primo,8/8/2015,U10MS,S,under-10
+3572,沈正轩,Shen-Jensen,Jensen,Shen,M,PRIMO,27/4/2016,U10MS,S,under-10
+3573,何禹辰,Ho Yu-Sen,YU SEN,HO,M,Primo Fencing,26/8/2016,U10MS,S,under-10
+3574,陳欽湶,CHAN YAM CHUEN,YAM CHUEN,ChHAN ,M,菁薈劍擊中心,29/10/2014,U10MS,S,under-10
+3575,魏霆恩,Ngai Aiden-Jacob,Aiden Jacob,Ngai,M,i-Fencing Alliance Club,30/4/2014,U10MS,S,under-10
+3576,李心裕,Li Sum-Yu,Sum Yu,Li,M,Primo Fencing,3/10/2014,U10MS,S,under-10
+3577,張駿,Cheung-Bladyn,Bladyn,Cheung,M,Primo ,15/7/2014,U10MS,S,under-10
+3578,劉卓翹,Lau-Jerome,Jerome,Lau,M,Apex,19/10/2014,U10MS,S,under-10
+3579,李楚堯,Lee Cho-Yiu,Cho Yiu,Lee,M,Primo Fencing,1/3/2016,U10MS,S,under-10
+3580,黃子力,Wong Tsz-Lik,Tsz lik ,Wong ,M,I fencing ,8/4/2014,U10MS,S,under-10
+3581,马凯瑞,Ma Kai-Rui,KAI RUI,MA,M,香港奉基小学,11/2/2014,U10MS,S,under-10
+3582,龍駿睿,Lung-Darren,Darren,Lung,M,Apex Team Fencing,2/12/2015,U10MS,S,under-10
+3583,葉柏灝,Yip Pak-Ho,Pak Ho,Yip,M,Primo Fencing,16/9/2014,U10MS,S,under-10
+3584,王倬熙,Wong Cheuk-Hei,Cheuk Hei,Wong ,M,Apex Team Fencing ,6/2/2015,U10MS,S,under-10
+3585,吳宥希,Ng Yau Hai-Yonas,Yau Hai Yonas,Ng,M,i-fencing,18/8/2015,U10MS,S,under-10
+3586,邓皓中,Deng-Haozhong,haozhong,deng,M,中山市,7/8/2014,U10MS,S,under-10
+3587,宋佳树,Song-Jiashu,jiashu,song,M,中山市,30/6/2014,U10MS,S,under-10
+3588,吴金宇,Wu-Jinyu,jinyu,wu,M,中山市,11/3/2014,U10MS,S,under-10
+3589,郑佳涵,Zheng Jia Han,JIA HAN,ZHENG,F,中山市,31/8/2014,U10MS,S,under-10
+3590,楊蕎語,Yang Rosalyn,Rosalyn,YANG,F,I Fencing,13/4/2015,U10MS,S,under-10
+3591,林子琪,Lam Tsz Ki,TSZ KI,LAM,F,Primo Fencing,13/6/2015,U10MS,S,under-10
+3592,李坤輿,Li Kwan Yu,Kwan Yu,Li,M,Ifencing ,28/2/2013,U12MS,S,under-12
+3593,霍永睿,Huo Yong Rui,YONG RUI,HUO,M,剑乐会,7/11/2013,U12MS,S,under-12
+3594,梅修平,Mei Xiu Ping,XIUPING,MEI,M,I-fencing Alliance Club,12/10/2013,U12MS,S,under-12
+3595,魏霆恩,Ngai Aiden Jacob,Aiden Jacob,Ngai,M,I-Fencing Alliance Club,30/4/2010,U12MS,S,under-12
+3596,張宇琛,Cheung Yu Sum,Yu sum,Cheung,M,劍樂會,18/6/2012,U12MS,S,under-12
+3597,李心裕,Li Sum Yu,Sum Yu,Li,M,Primo Fencing,3/10/2014,U12MS,S,under-12
+3598,蕭綮柏,Siu Kai Pak Ethan,Kai Pak Ethan,Siu,M,劍擊全方位,11/1/2013,U12MS,S,under-12
+3599,陳冠行,Chan Kwun Hang,Kwun Hang, Chan,M,Blazing Star Fencing,6/4/2012,U12MS,S,under-12
+3600,黃咏浩,Huang Yong Hao,YONGHAO ,HUANG ,M,劍樂會,31/1/2012,U12MS,S,under-12
+3601,陳澤鋆,Chan Chak Kwan,Chak Kwan,Chan,M,Primo Fencing,5/7/2012,U12MS,S,under-12
+3602,陳安然,Chan Aaron An Ran,Aaron An Ran ,Chan ,M,Ifencing ,25/1/2013,U12MS,S,under-12
+3603, 孔令邦,Kong Ling Bang,lingbang,kong,M,中山市,6/1/2012,U12MS,S,under-12
+3604,柯竣曦,Ke Jun Xi,junxi,ke,M,中山市,19/3/2012,U12MS,S,under-12
+3605,罗曼纳,Luo Manna ,manna,luo,F,中山市,29/9/2013,U12MS,S,under-12
+3606,鄭宇晴,Cheng Yu Ching Mavis,Yu Ching Mavis,Cheng,F,I Fencing,19/12/2011,U12MS,S,under-12
+3607,易炘蕎,Yick Yan Kiu,Yan kiu,Yick ,F,亞洲劍擊學院,1/9/2012,U12MS,S,under-12
+3608,常洛晴,Chang Rochelle,Rochelle,Chang,F,Ifencing,6/9/2012,U12MS,S,under-12
+3609,余若蘭,Yu Yeuk Lan Serena,YEUK LAN SERENA,Yu,F,Ifencing,16/3/2013,U12MS,S,under-12
+3610,張胤賢,Cheung Yan Yin Emmet,Yan Yin Emmet,Cheung,M,IFencing,27/4/2010,U14MS,S,under-14
+3611,王子懿,Wong Zi Yi,Zi Yi,Wong ,M,Primo Fencing ,29/12/2010,U14MS,S,under-14
+3612,师来,Shi Lion,Lion,SHI,M,Primo Fenching,11/11/2011,U14MS,S,under-14
+3613,梁逸曦,Leung Yat Hei Hayden,Yat Hei Hayden,Leung ,M,劍樂會,22/9/2011,U14MS,S,under-14
+3614,周駿,Zhou Chun,Chun,Zhou ,M,i-fencing,17/12/2010,U14MS,S,under-14
+3615,羅啟瀚,Law Kai Hon,Kai Hon,LAW,M,劍樂會,10/6/2011,U14MS,S,under-14
+3616,楊濤瑞,YANG Padraig ,Padraig ,YANG,M,I fencing ,23/7/2010,U14MS,S,under-14
+3617,李志賢,Lee Chi Yin Andrew ,Chi Yin Andrew ,Lee,M,i fencing,30/9/2010,U14MS,S,under-14
+3618,姚宇凯,Yao Yukai,Yukai,Yao,M,中山市,30/10/2010,U14MS,S,under-14
+3619,游熙桢,You Xi Zhen,xizhen,you,F,中山市,2/2/2010,U14MS,S,under-14
+3620,李楚慧,Lee Cho Wai,Cho Wai,Lee,F,Primo Fencing,2/9/2011,U14MS,S,under-14
+3621,张悦彤,Zhang Yue Tong,Yuetong,Zhang,F,ifencing club,19/8/2010,U14MS,S,under-14
+3622,譚嘉誠,Tam Ka Shing Clinton,Ka Shing Clinton,Tam,M,劍樂會,8/4/2016,U8ME,E,under-8
+3623,羅衍舜,LAW LIT HEI,LIT HEI,LAW,M,i-fencing,16/10/2016,U8ME,E,under-8
+3624,黎信曦,LAI SHUN HEI,SHUN HEI,LAI,M,劍樂會,15/9/2026,U8ME,E,under-8
+3625,蕭子祐,Siu Tsz Yau,Tsz Yau,Siu,M,Fencing Point / 崇真小學暨幼稚園,20/6/2016,U8ME,E,under-8
+3626,黃允謙,Wong Wan Him,Wan Him,Wong,M,菁薈,13/12/2016,U8ME,E,under-8
+3627,邱雋喬,YAU CHUN KIU Michael,CHUN KIU Michael,YAU,M,I-fencing,17/1/2017,U8ME,E,under-8
+3628,章予骁,Zhang William,William,Zhang,M,劍樂會,19/2/2016,U8ME,E,under-8
+3629,黎擎亨,Lai King Hang,King Hang,Lai,M,劍樂會,26/8/2016,U8ME,E,under-8
+3630,陳頌熙,Chan Chung Hei Clayton,Chung Hei Clayton ,Chan,M,Byjoss,20/3/2016,U8ME,E,under-8
+3631,楊岳霖,Yeung Ngok lam,Ngok lam,Yeung,M,I fencing,5/2/2016,U8ME,E,under-8
+3632,蘇頌壹,So chung Yat Ted,chung Yat Ted,So,M,I-Fencing Club,24/7/2017,U8ME,E,under-8
+3633,鄭劭洋,Cheng Shiu yeung Benjamin,Shiu yeung Benjamin,Cheng,M,I-Fencing,21/7/2017,U8ME,E,under-8
+3634,楊子毅,YEUNG TSZ NGAI,TSZ NGAI,YEUNG,M,剑楽會,23/12/2016,U8ME,E,under-8
+3635,梁曦瑜,Leung Hei Yu,Hei Yu,Leung,F,I-fencing,16/6/2017,U8ME,E,under-8
+3636,李書韻,Lee Seraphim,Seraphim,Lee,F,iFencing/Pui Kiu College,27/5/2016,U8ME,E,under-8
+3637,馬芯怡,Ma Sum Yee, Sum Yee,MA,F,ifencing ,21/10/2016,U8ME,E,under-8
+3638,傅衍如,Fu Hin Yu,Hin Yu,Fu,F,ifencing ,25/5/2016,U8ME,E,under-8
+3639,侯锦添,Hou Jin Tian,jintian,hou,M,中山市,25/4/2014,U10E,E,under-10
+3640,马嘉睿,Ma Jia  Rui,Jia rui,Ma,M,中山市,30/6/2014,U10E,E,under-10
+3641,施演琛,Si Jar Ed,Jared ,Si,M,i-fencing,28/4/2014,U10E,E,under-10
+3642,陳信一,Chan Shu N Yat,Shun Yat,Chan ,M,Po Leung Kuk Choi Kai Yau School,29/6/2015,U10E,E,under-10
+3643,關煒曄,Kwan Wai  Yip,Wai Yip ,Kwan ,M,Fencing Formula ,11/12/2014,U10E,E,under-10
+3644,馮正匡,Fung Lew Is,Lewis,Fung,M,-,21/3/2015,U10E,E,under-10
+3645,薛希哲,Sit Hei  Tsit,Hei Tsit,Sit,M,LaSalle Primary School,13/8/2014,U10E,E,under-10
+3646,陳偉宏,Chan Wai  Wang,WAI WANG,CHAN,M,HONG KONG FENCING SCHOOL,30/1/2014,U10E,E,under-10
+3647,沈睿勤,Shum Yui  Kan,Yui Kan,Shum,M,PRIMO,26/9/2014,U10E,E,under-10
+3648,葉穎霖,Yip Wing Lam,Wing Lam,Yip ,M,La Salle Primary School ,16/6/2014,U10E,E,under-10
+3649,曹學霖,Cho Aid En Hok Lam,Aiden Hok Lam,Cho ,M,I fencing ,13/5/2014,U10E,E,under-10
+3650,袁浚熙,Yuen Tsu N Hei,Tsun Hei,Yuen,M,Ifencing,28/10/2014,U10E,E,under-10
+3651,黃梓浚,Wong Tsz  Chun,Tsz Chun ,Wong,M,Kowloon Tong School (Primary Section),11/6/2014,U10E,E,under-10
+3652,薛文睿,Sit Man  Yui,MAN YUI,SIT ,M,東華三院蔡榮星小學,5/11/2014,U10E,E,under-10
+3653,余臻昊,Yu Hob Ert Junho,Hobert Junho,Yu,M,劍樂會,21/8/2014,U10E,E,under-10
+3654,尹知行,Wan Chi  Hang,Chi Hang,Wan,M,IFencing,12/3/2014,U10E,E,under-10
+3655,余尚宸,Yu Shang Chen,SHANGCHEN,YU,M,Ifencing,27/10/2014,U10E,E,under-10
+3656,傅衍心,Fu Hin Sum,HIN SUM,FU,M,Ifencing,22/5/2014,U10E,E,under-10
+3657,林朗軒,Lan Long Hin,Long Hin,Lan,M,雨天晴,11/5/2012,U12ME,E,under-12
+3658,王奕铭,Wang Oscar,OSCAR,WANG,M,剑乐会,25/6/2013,U12ME,E,under-12
+3659,黃丞熹,Wong Shing Hei,Shing Hei,Wong,M,I Fencing ,5/5/2012,U12ME,E,under-12
+3660,張文朝,Zhang Man Chiu,Man Chiu,Zhang,M,Ifengcing,2/7/2012,U12ME,E,under-12
+3661,黃梓浚,Wong Tsz Chun,Tsz Chun ,Wong ,M,Kowloon Tong School ( Primary Section),11/6/2014,U12ME,E,under-12
+3662,潘晉,Poon Chun,Chun,Poon ,M,Hong Kong fencing school,28/10/2012,U12ME,E,under-12
+3663,梁宇航,Liang Yu Hang,yuhang,liang,M,中山市,23/7/2012,U12ME,E,under-12
+3664,黄铄,Huang Shou,Shou,Huang,M,中山市,10/7/2012,U14ME,E,under-14
+3665,余尚宸,Yu Shang Chen,SHANGCHEN,YU,M,Ifencing,27/10/2014,U12ME,E,under-12
+3666,-,Zhang Karen Ling Ling,Karen lingling,Zhang ,F,I fencing alliance club,14/6/2012,U12ME,E,under-12
+3667,黃敏熙,Wong Kaley,Kaley,Wong,F,HKFS,22/3/2012,U12ME,E,under-12
+3668,馮康悦,Fung Charise,Charise,Fung,F,BJOSS ,6/2/2013,U12ME,E,under-12
+3669,謝明昕,Tse Ming Yan,Ming Yan,Tse,F,劍樂會,26/9/2012,U12ME,E,under-12
+3670,李喻心,Li Raina,Raina,Li,F,Byjoss Fencing,18/8/2012,U12ME,E,under-12
+3671,李翔,Li Xiang,xiang,li,F,中山市,13/10/2013,U12ME,E,under-12
+3672,黄韵晴,Huang Yun Qing,yun qing,Huang,F,中山市,30/10/2012,U12ME,E,under-12
+3673,楊浩駿,Yang Ho Chun,HO CHUN,YANG,M,劍樂會,31/8/2011,U14E,E,under-14
+3674,譚至釗,Tam Chi Chiu,Chi chiu,Tam,M,劍樂會,7/10/2011,U14E,E,under-14
+3675,曾灝朗,Tsang Max,Max,Tsang,M,劍樂會,16/1/2010,U14E,E,under-14
+3676,李曉瑋,Lee Kelvin,Kelvin,Lee,M,i-fencing,26/6/2010,U14E,E,under-14
+3677,劉顯祐,Lau Hin Yau Tymon,HIN YAU TYMON,LAU,M,禮悅劍擊學院,5/10/2010,U14E,E,under-14
+3678,邱彥中,Yau Yin Chung,Yin chung,Yau,M,Hk Fencing  School,11/7/2011,U14E,E,under-14
+3679,楊栢,Young Bai,Bai,Young ,M,MOSTT,25/10/2011,U14E,E,under-14
+,何思畅,HE SICHANG,SICHANG,HE,F,深圳盐田区击剑馆,11/11/2010,U14MS,S,under-14

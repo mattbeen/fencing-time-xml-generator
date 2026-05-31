@@ -1,0 +1,7 @@
+event,team_id,team_name,team_country,team_club,short_title,long_title,sex,id,last_name,first_name,chn_name,nation,licence,birth
+TMF,T001,Sample Team A,HKG,Sample Club A,Team Foil Men,Sample Team Foil Men,M,8001,One,Alpha,選手一,HKG,8001,12/3/2008
+TMF,T001,Sample Team A,HKG,Sample Club A,Team Foil Men,Sample Team Foil Men,M,8002,Two,Beta,選手二,HKG,8002,5/8/2007
+TMF,T001,Sample Team A,HKG,Sample Club A,Team Foil Men,Sample Team Foil Men,M,8003,Three,Gamma,選手三,HKG,8003,21/1/2008
+TMF,T002,Sample Team B,HKG,Sample Club B,Team Foil Men,Sample Team Foil Men,M,8004,Four,Delta,選手四,HKG,8004,15/4/2008
+TMF,T002,Sample Team B,HKG,Sample Club B,Team Foil Men,Sample Team Foil Men,M,8005,Five,Epsilon,選手五,HKG,8005,22/6/2007
+TMF,T002,Sample Team B,HKG,Sample Club B,Team Foil Men,Sample Team Foil Men,M,8006,Six,Zeta,選手六,HKG,8006,9/9/2008

@@ -1,0 +1,7 @@
+id,chn_name,full_name,first_name,last_name,sex,club,birth,event,weapon,group
+9001,選手一,Fencer One Alpha,Alpha,One,M,Sample Club A,14/4/2020,U5MF,F,under-5
+9002,選手二,Fencer Two Beta,Beta,Two,M,Sample Club B,10/4/2020,U5MF,F,under-5
+9003,選手三,Fencer Three Gamma,Gamma,Three,M,Sample Club C,4/5/2019,U5MF,F,under-5
+9004,選手四,Fencer Four Delta,Delta,Four,F,Sample Club B,9/5/2019,U5MF,F,under-5
+9005,選手五,Fencer Five Epsilon,Epsilon,Five,M,Sample Club A,30/12/2018,U9MF,F,under-9
+9006,選手六,Fencer Six Zeta,Zeta,Six,M,Sample Club C,18/12/2018,U9MF,F,under-9
