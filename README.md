@@ -93,22 +93,6 @@ Sample: [`resources/team_list_sample.csv`](resources/team_list_sample.csv)
 
 Output root element: `BaseCompetitionParEquipes`, with separate `<Equipes>` and `<Tireurs>` blocks. Each fencer includes an `Equipe="..."` attribute matching the team `ID`.
 
-## CLI (individual events only)
-
-```bash
-uv run python fencing_time_convert.py path/to/competitors.csv -o output/
-```
-
-Options:
-
-```text
--o, --output-dir     Directory for XML files (default: current directory)
---errors-file        CSV for failed rows (default: competitor_errors.csv)
---year               Competition year
---date               Competition date (DD.MM.YYYY)
---file-date          XML file date (DD.MM.YYYY)
-```
-
 Accepts `.csv`, `.xlsx`, and `.xls` input files.
 
 ## Project layout
@@ -121,13 +105,4 @@ fencing_time_utils.py       Shared date/ZIP helpers
 streamlit_app.py            App entry point
 streamlit_shared.py         Shared UI (upload, preview, generate, download)
 resources/                  Sample CSV files for the UI
-reference/                  Original notebook and working XML examples
-output/                     Local generated XML (gitignored)
 ```
-
-## Reference files
-
-- [`reference/U5MF.xml`](reference/U5MF.xml) — working individual event XML example
-- [`reference/fencing_time_20241208.ipynb`](reference/fencing_time_20241208.ipynb) — original conversion notebook
-
-Design notes and tradeoffs are recorded in [`implementation-note.md`](implementation-note.md).
